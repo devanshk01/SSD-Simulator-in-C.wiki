@@ -240,7 +240,7 @@ Run options:
 ## Sample Run
 
 ```bash
-./ssd_simulator -s 123 -n 5 -P 0/100/0 -T log -l 10 -B 3 -p 4 -J -S
+./ssd -s 123 -n 5 -P 0/100/0 -T log -l 10 -B 3 -p 4 -J -S
 ```
 
 Produces a dump and GC trace for 5 writes, then prints stats.
